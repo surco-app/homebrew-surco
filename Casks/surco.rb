@@ -1,9 +1,9 @@
 cask "surco" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.54.0"
-  sha256 arm:   "98d5ac516ab3f6a5016c03aa8ea641d2f830e95db632a0068a09debe948917fc",
-         intel: "ec81f9fbe4ee289eaaa34635fedff9d5b4b6158791e01ad612592225411107e1"
+  version "1.55.1"
+  sha256 arm:   "0367445012b823d9f3bcbc330a50e70c33a0837daa8cf614c21c30e3a049c94f",
+         intel: "19d7c1f69ac08ba14c7964099018e92273e24b087c77687f27086554d78a5bb3"
 
   url "https://github.com/surco-app/surco-releases/releases/download/v#{version}/Surco-#{version}-#{arch}.dmg"
   name "Surco"
